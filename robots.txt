@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://smp.combest-tools.com/sitemap.xml
